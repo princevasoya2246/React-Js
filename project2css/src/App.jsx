@@ -22,6 +22,7 @@ function App() {
     <div style={styles.background}>
       <h1 style={styles.heading}>Hello, World!</h1>
       <p style={styles.paragraph}>This is a simple React application.</p>
+      <h1 style={{ color: 'red', fontSize: '30px', textAlign: 'center' }}>This is a heading with inline styles.</h1>
     </div>
   )
 }
